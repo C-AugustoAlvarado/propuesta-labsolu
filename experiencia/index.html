@@ -13,7 +13,7 @@
 <meta property="og:title" content="L'Absolu · Carlo Corinto">
 <meta property="og:description" content="La página que abre el chip del glorificador y del acrílico: registro, la tarjeta que se rocía y el kit de regalo, en demostración.">
 <meta property="og:url" content="https://propuesta-labsolu.pages.dev/experiencia/">
-<meta property="og:image" content="https://propuesta-labsolu.pages.dev/assets/img/compartir.jpg?v=4">
+<meta property="og:image" content="https://propuesta-labsolu.pages.dev/assets/img/compartir.jpg?v=5">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -216,7 +216,7 @@ dialog.ve .hoja{transform:none}
       <h1 id="titulo">L'Absolu</h1>
     </div>
     <p class="lema" id="lema">Regístrate, rocía tu tarjeta y llévate tu paisaje.</p>
-    <p class="estado" id="estado" role="status"><i aria-hidden="true"></i><span id="estado-t">Con tu compra de L'Absolu, kit de regalo: quedan 45 en esta tienda</span></p>
+    <p class="estado" id="estado" role="status"><i aria-hidden="true"></i><span id="estado-t">Con tu compra de L'Absolu, kit de regalo: quedan 30 en esta tienda</span></p>
     <form id="registro" method="dialog" novalidate>
       <fieldset class="modo">
         <legend class="sr">Regístrate con</legend>
@@ -230,7 +230,7 @@ dialog.ve .hoja{transform:none}
       <p class="error" id="acepto-e" aria-live="polite"></p>
       <label class="acepto"><input type="checkbox" id="novedades"><span>Quiero recibir novedades de Carlo Corinto (opcional).</span></label>
       <button class="boton" type="submit">Registrarme y revelar</button>
-      <p class="reglas" id="reglas">Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona (un mouse inalámbrico y una tarjeta localizadora), hasta agotar los 45 de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. <a href="#bases" data-abre="bases">Bases</a>.</p>
+      <p class="reglas" id="reglas">Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona (un mouse inalámbrico y una tarjeta localizadora), hasta agotar los 30 de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. <a href="#bases" data-abre="bases">Bases</a>.</p>
     </form>
     <div class="hecho" id="hecho" hidden>
       <p class="cap" id="hecho-t" tabindex="-1">Ya participaste</p>
@@ -278,18 +278,30 @@ dialog.ve .hoja{transform:none}
 
 <script>
 const CAMPANA={
-  kitsPorTienda:45,
+  kitsPorTienda:30,
   tiendas:{
-    polanco:["Polanco","c"],perisur:["Perisur","c"],"parque-delta":["Parque Delta","c"],lindavista:["Lindavista","c"],
-    satelite:["Satélite","c"],monterrey:["Monterrey","c"],"monterrey-la-fe":["Monterrey La Fe","c"],
-    guadalajara:["Guadalajara","c"],puebla:["Puebla","c"],merida:["Mérida","c"],
-    insurgentes:["Insurgentes","d"],"cd-juarez":["Cd. Juárez","d"],tijuana:["Tijuana","d"],mexicali:["Mexicali","d"],
-    culiacan:["Culiacán","d"],mazatlan:["Mazatlán","d"],zapopan:["Zapopan","d"],"zapopan-la-perla":["Zapopan La Perla","d"],
-    leon:["León","d"],morelia:["Morelia","d"],pachuca:["Pachuca","d"],oaxaca:["Oaxaca","d"],cancun:["Cancún","d"],
-    chetumal:["Chetumal","d"],tapachula:["Tapachula","d"]
+    insurgentes:["Insurgentes","c"],lindavista:["Lindavista","c"],mitikah:["Mitikah","c"],
+    "parque-delta":["Parque Delta","c"],perisur:["Perisur","c"],polanco:["Polanco","c"],
+    satelite:["Satélite","c"],"ciudad-jardin":["Ciudad Jardín","d"],coapa:["Coapa","d"],tepeyac:["Tepeyac","d"],
+    ecatepec:["Ecatepec","c"],centro:["Centro","d"],perinorte:["Perinorte","d"],tezontle:["Tezontle","d"],
+    tlalnepantla:["Tlalnepantla","d"],monterrey:["Monterrey","c"],"monterrey-la-fe":["Monterrey La Fe","c"],
+    mexicali:["Mexicali","d"],tijuana:["Tijuana","d"],culiacan:["Culiacán","d"],
+    "monterrey-cumbres":["Monterrey Cumbres","d"],"monterrey-valle":["Monterrey Valle","d"],
+    guadalajara:["Guadalajara","c"],"guadalajara-oblatos":["Guadalajara Oblatos","c"],morelia:["Morelia","d"],
+    tlaquepaque:["Tlaquepaque","d"],aguascalientes:["Aguascalientes","d"],irapuato:["Irapuato","d"],
+    leon:["León","d"],"plaza-patria":["Plaza Patria","d"],"puerto-vallarta":["Puerto Vallarta","d"],
+    queretaro:["Querétaro","d"],"queretaro-antea":["Querétaro Antea","d"],zacatecas:["Zacatecas","d"],
+    zapopan:["Zapopan","d"],puebla:["Puebla","c"],metepec:["Metepec","d"],pachuca:["Pachuca","d"],
+    toluca:["Toluca","d"],cordoba:["Córdoba","d"],cuernavaca:["Cuernavaca","d"],orizaba:["Orizaba","d"],
+    "poza-rica":["Poza Rica","d"],veracruz:["Veracruz","d"],xalapa:["Xalapa","d"],merida:["Mérida","c"],
+    oaxaca:["Oaxaca","c"],cancun:["Cancún","d"],tapachula:["Tapachula","d"],
+    "acapulco-galerias":["Acapulco Galerías","d"],campeche:["Campeche","d"],
+    "playa-del-carmen":["Playa del Carmen","d"],"tuxtla-gutierrez":["Tuxtla Gutiérrez","d"],
+    "tuxtla-oriente":["Tuxtla Oriente","d"],villahermosa:["Villahermosa","d"],
+    "villahermosa-altabrisa":["Villahermosa Altabrisa","d"]
   },
   demoCompleta:"perisur",
-  demoDigital:"tijuana",
+  demoDigital:"queretaro",
   legal:{
     aviso:["<b>Responsable.</b> [Razón social de la marca] («Carlo Corinto»), con domicilio en [domicilio], es responsable de tus datos personales.",
            "<b>Qué datos.</b> Tu celular o tu correo, y la tienda, la fecha y la hora de tu registro. Si recoges el kit, también el número, la fecha y la tienda de tu ticket de compra. No pedimos datos sensibles.",
@@ -299,10 +311,10 @@ const CAMPANA={
            "<b>Cuándo se borran.</b> El [28 de febrero de 2027]. Los de quienes recibieron un kit se conservan bloqueados [plazo que defina la marca], solo para comprobar la entrega. Quedan las cifras por tienda y, aparte, los contactos de quienes aceptaron novedades.",
            "<b>Tus derechos.</b> Para acceder a tus datos, corregirlos, cancelarlos, oponerte a su uso o retirar tu consentimiento, escribe a [correo de privacidad]. Aviso de privacidad integral: [enlace]."],
     bases:["<b>Organiza.</b> [Razón social de la marca], con domicilio en [domicilio]. Promoción de Carlo Pour Homme L'Absolu. Liverpool no organiza esta promoción.",
-           "<b>Vigencia.</b> Del 4 al 17 de enero de 2027, en las 25 tiendas Liverpool participantes: {tiendas}.",
+           "<b>Vigencia.</b> Del 4 al 17 de enero de 2027, en las 56 tiendas Liverpool participantes: {tiendas}.",
            "<b>Quién participa.</b> Personas de 18 años o más, con un registro por persona, con celular o con correo. Para registrarte y guardar tu paisaje no hace falta comprar. No participan empleados de la marca, de Liverpool ni de ATMK.",
            "<b>Tu paisaje.</b> Todas las personas registradas reciben el paisaje de L'Absolu como fondo de pantalla.",
-           "<b>Kit de regalo.</b> Solo en las 10 tiendas con experiencia completa: {completas}. Con la compra de Carlo Pour Homme L'Absolu [presentación participante] durante la vigencia, un kit por persona, hasta agotar los kits de cada tienda: 500 kits, 45 por tienda y 50 de reserva, que la marca asigna a esas tiendas según la demanda; esta página dice cuántos le quedan a la tuya. Todas las personas que compran reciben el mismo kit: no hay sorteo ni azar.",
+           "<b>Kit de regalo.</b> Solo en las 15 tiendas con regalo: {completas}. Con la compra de Carlo Pour Homme L'Absolu [presentación participante] durante la vigencia, un kit por persona, hasta agotar los kits de cada tienda: 500 kits, 30 por tienda y 50 de reserva, que la marca asigna a esas tiendas según la demanda; esta página dice cuántos le quedan a la tuya. Todas las personas que compran reciben el mismo kit: no hay sorteo ni azar.",
            "<b>Entrega.</b> Tu código es personal y sirve una vez: muéstralo a la promotora con tu ticket, el mismo día y en la tienda de la compra, de [horario de la promotora]. Si te registraste en otra tienda, al abrir la página en una tienda con kit aparece tu código. La entrega queda registrada.",
            "<b>El kit.</b> Un mouse inalámbrico, que se conecta por Bluetooth, y una tarjeta localizadora, los dos con el emblema de Carlo Corinto, en su estuche, con instructivos y pólizas de garantía en español. La tarjeta funciona con iPhone, en la app Encontrar, o con Android 9 o posterior, en Localizador de Google: se elige una red al configurarla. Cada pieza tiene la garantía de su fabricante o importador en México, en los términos de su póliza. El kit no se cambia por dinero ni por otro producto; si se devuelve la compra de L'Absolu, se devuelve el kit completo.",
            "<b>Dudas.</b> [Teléfono y horario de atención]."]
