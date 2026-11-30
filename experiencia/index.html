@@ -11,7 +11,7 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="ATMK">
 <meta property="og:title" content="L'Absolu · Carlo Corinto">
-<meta property="og:description" content="La página que abre el chip del mueble y del acrílico: registro, la tarjeta que se rocía y el kit de regalo, en demostración.">
+<meta property="og:description" content="La página que abre el chip del glorificador y del acrílico: registro, la tarjeta que se rocía y el kit de regalo, en demostración.">
 <meta property="og:url" content="https://propuesta-labsolu.pages.dev/experiencia/">
 <meta property="og:image" content="https://propuesta-labsolu.pages.dev/assets/img/compartir.jpg?v=4">
 <meta property="og:image:type" content="image/jpeg">
@@ -230,7 +230,7 @@ dialog.ve .hoja{transform:none}
       <p class="error" id="acepto-e" aria-live="polite"></p>
       <label class="acepto"><input type="checkbox" id="novedades"><span>Quiero recibir novedades de Carlo Corinto (opcional).</span></label>
       <button class="boton" type="submit">Registrarme y revelar</button>
-      <p class="reglas" id="reglas">Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona, hasta agotar los 45 de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. <a href="#bases" data-abre="bases">Bases</a>.</p>
+      <p class="reglas" id="reglas">Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona (un mouse inalámbrico y una tarjeta localizadora), hasta agotar los 45 de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. <a href="#bases" data-abre="bases">Bases</a>.</p>
     </form>
     <div class="hecho" id="hecho" hidden>
       <p class="cap" id="hecho-t" tabindex="-1">Ya participaste</p>
@@ -302,9 +302,9 @@ const CAMPANA={
            "<b>Vigencia.</b> Del 4 al 17 de enero de 2027, en las 25 tiendas Liverpool participantes: {tiendas}.",
            "<b>Quién participa.</b> Personas de 18 años o más, con un registro por persona, con celular o con correo. Para registrarte y guardar tu paisaje no hace falta comprar. No participan empleados de la marca, de Liverpool ni de ATMK.",
            "<b>Tu paisaje.</b> Todas las personas registradas reciben el paisaje de L'Absolu como fondo de pantalla.",
-           "<b>Kit de regalo.</b> Solo en las 10 tiendas con experiencia completa: {completas}. Con la compra de Carlo Pour Homme L'Absolu [presentación participante] durante la vigencia, un kit por persona, hasta agotar existencias: 500 kits, 45 por tienda y 50 de reserva. Todas las personas que compran reciben el mismo kit: no hay sorteo ni azar.",
+           "<b>Kit de regalo.</b> Solo en las 10 tiendas con experiencia completa: {completas}. Con la compra de Carlo Pour Homme L'Absolu [presentación participante] durante la vigencia, un kit por persona, hasta agotar los kits de cada tienda: 500 kits, 45 por tienda y 50 de reserva, que la marca asigna a esas tiendas según la demanda; esta página dice cuántos le quedan a la tuya. Todas las personas que compran reciben el mismo kit: no hay sorteo ni azar.",
            "<b>Entrega.</b> Tu código es personal y sirve una vez: muéstralo a la promotora con tu ticket, el mismo día y en la tienda de la compra, de [horario de la promotora]. Si te registraste en otra tienda, al abrir la página en una tienda con kit aparece tu código. La entrega queda registrada.",
-           "<b>El kit.</b> No se cambia por dinero ni por otro producto.",
+           "<b>El kit.</b> Un mouse inalámbrico, que se conecta por Bluetooth, y una tarjeta localizadora, los dos con el emblema de Carlo Corinto, en su estuche, con instructivos y pólizas de garantía en español. La tarjeta funciona con iPhone, en la app Encontrar, o con Android 9 o posterior, en Localizador de Google: se elige una red al configurarla. Cada pieza tiene la garantía de su fabricante o importador en México, en los términos de su póliza. El kit no se cambia por dinero ni por otro producto; si se devuelve la compra de L'Absolu, se devuelve el kit completo.",
            "<b>Dudas.</b> [Teléfono y horario de atención]."]
   }
 };
@@ -319,7 +319,7 @@ const CAMPANA={
   const estado=$("estado"), estadoT=$("estado-t"), reglas=$("reglas");
   const BASES='<a href="#bases" data-abre="bases">Bases</a>.';
   const REGLAS={
-    c:"Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona, hasta agotar los "+CAMPANA.kitsPorTienda+" de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. "+BASES,
+    c:"Del 4 al 17 de enero de 2027. Con la compra de Carlo Pour Homme L'Absolu en esta tienda, un kit de regalo por persona (un mouse inalámbrico y una tarjeta localizadora), hasta agotar los "+CAMPANA.kitsPorTienda+" de esta tienda: muestra tu código y tu ticket a la promotora el mismo día. Sin sorteo. Mayores de 18. "+BASES,
     d:"Del 4 al 17 de enero de 2027. Regístrate, rocía tu tarjeta y guarda tu paisaje; no hace falta comprar. Mayores de 18, un registro por persona. "+BASES
   };
   const AVISO={
